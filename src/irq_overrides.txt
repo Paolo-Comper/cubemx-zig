@@ -1,0 +1,2 @@
+# IRQ handlers exported from Zig that also exist in CubeMX's *_it.c.
+TIM3_IRQHandler

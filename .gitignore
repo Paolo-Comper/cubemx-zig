@@ -1,0 +1,15 @@
+# CubeMX-generated project: regenerate locally with STM32CubeMX
+/cubemx/
+
+# Zig build artifacts and caches
+/.zig-cache/
+/zig-out/
+/build/
+
+# Editor / OS noise
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+.idea/

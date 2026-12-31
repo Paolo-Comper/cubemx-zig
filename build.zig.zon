@@ -1,0 +1,17 @@
+.{
+    .name = .cubemx_zig,
+    .version = "0.1.0",
+    .fingerprint = 0xf807f4f6b2f0a97c,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "include",
+        "tools",
+        "scripts",
+        "init.sh",
+        "README.md",
+    },
+}
